@@ -49,7 +49,7 @@
 ###
 
 <h2 align="center">
-  <a href="https://tu-web.com" target="_blank">🌐 Click here to visit my website</a>
+  <a href="https://https://glichardo.dpdns.org/" target="_blank">🌐 Click here to visit my website</a>
 </h2>
 
 ###
@@ -94,9 +94,6 @@
   </a>
   <a href="https://instagram.com" target="_blank">
     <img src="https://shields.io" height="25" alt="instagram logo"  />
-  </a>
-  <a href="mailto:rodrigodelgadobadea@gmail.com" target="_blank">
-    <img src="https://shields.io" height="25" alt="gmail logo"  />
   </a>
   <a href="https://linkedin.com" target="_blank">
     <img src="https://shields.io" height="25" alt="linkedin logo"  />
